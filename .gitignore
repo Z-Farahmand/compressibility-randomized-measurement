@@ -1,0 +1,13 @@
+# macOS and Python
+.DS_Store
+__pycache__/
+*.pyc
+
+# data written by the codes; only the trained transformer and its table are kept
+data/*
+!data/transformer/
+data/transformer/*
+!data/transformer/fisher_multi_n.csv
+!data/transformer/run/
+data/transformer/run/*
+!data/transformer/run/best.pkl
